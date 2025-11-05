@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Doador — ONG</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="app-header">
+      <h1>Área do Doador / Apoiador</h1>
+      <nav><a href="cadastro.html" class="nav-link">Voltar</a></nav>
+    </header>
+
+    <main class="card">
+      <section>
+        <h2>Projetos e impactos</h2>
+        <button class="btn" onclick="doador.verProjetos()">Ver projetos (esboço)</button>
+      </section>
+
+      <section>
+        <h2>Doar</h2>
+        <p class="muted">Processo de doação online (integração com gateway necessária).</p>
+        <button class="btn btn-primary" onclick="doador.realizarDoacao({valor:100})">Doar R$100 (esboço)</button>
+      </section>
+
+      <section>
+        <h2>Transparência</h2>
+        <button class="btn" onclick="doador.relatorioTransparencia()">Relatórios (esboço)</button>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

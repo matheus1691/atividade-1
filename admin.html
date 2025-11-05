@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin — ONG</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="app-header">
+      <h1>Painel do Administrador</h1>
+      <nav><a href="cadastro.html" class="nav-link">Voltar</a></nav>
+    </header>
+
+    <main class="card">
+      <section>
+        <h2>Informações institucionais</h2>
+        <p class="muted">Gerencie missão, visão e descrições.</p>
+        <button class="btn btn-primary" onclick="admin.carregarInfoInstitucionais()">Carregar (esboço)</button>
+      </section>
+
+      <section>
+        <h2>Projetos</h2>
+        <p class="muted">Cadastrar / editar projetos</p>
+        <button class="btn" onclick="admin.cadastrarProjeto({titulo:'Projeto X'})">Cadastrar projeto (esboço)</button>
+      </section>
+
+      <section>
+        <h2>Métricas & Doações</h2>
+        <button class="btn" onclick="admin.acompanharMetrics()">Ver métricas (esboço)</button>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

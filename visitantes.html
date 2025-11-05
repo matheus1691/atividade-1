@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Visitar — ONG</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="app-header">
+      <h1>Bem-vindo à ONG</h1>
+      <nav><a href="cadastro.html" class="nav-link">Cadastre-se</a></nav>
+    </header>
+
+    <main class="card">
+      <section>
+        <h2>Sobre a organização</h2>
+        <p class="muted">Missão, visão e contato.</p>
+        <button class="btn" onclick="visitante.verOrganizacao()">Ver (esboço)</button>
+      </section>
+
+      <section>
+        <h2>Galeria</h2>
+        <p class="muted">Fotos de atividades.</p>
+        <button class="btn" onclick="visitante.galeriaAtividades()">Galeria (esboço)</button>
+      </section>
+
+      <section>
+        <h2>Compartilhar</h2>
+        <button class="btn" onclick="visitante.compartilharRedeSocial('https://twitter.com/intent/tweet?text=Conhe%C3%A7a+esta+ONG')">Compartilhar</button>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
